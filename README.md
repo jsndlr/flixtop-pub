@@ -33,6 +33,8 @@ FlixTop keeps one person's or a small group's watching life in one place, withou
 - Built-in HLS video player with stream source fallback and quality selection
 - Subtitle support with auto-sync, plus audio track and playback settings
 - Official YouTube trailers
+- Selected Philippine shows with full episodes from official YouTube channels
+- Offline downloads in the web app for supported sources
 - Full-screen trailer playback on TV
 - Skip intro, recap, credits, and next-episode prompts
 - Smooth D-pad hold-to-seek preview on TV: hold Left or Right, see the preview build up, and jump once on release
