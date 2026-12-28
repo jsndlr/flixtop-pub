@@ -4,7 +4,7 @@ A personal movie and TV catalog with a watchlist, episode tracking, Continue Wat
 
 - **Web app:** https://flixtop.watchroom.workers.dev
 - **Android TV APK:** [Download the latest release](https://github.com/jsndlr/flixtop-pub/releases/latest)
-- **Current TV version:** 0.1.24 ([what's new](https://github.com/jsndlr/flixtop-pub/releases/tag/tv-v0.1.24%2Bvc24))
+- **Current TV version:** 0.1.25 ([what's new](https://github.com/jsndlr/flixtop-pub/releases/tag/tv-v0.1.25%2Bvc25))
 
 This repository hosts the public Android TV APK builds and release notes. The app source is maintained separately and privately.
 
